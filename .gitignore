@@ -21,3 +21,7 @@ Thumbs.db
 data/
 *.faiss
 postgres_data/
+
+artifacts/*.faiss
+artifacts/*.parquet
+evals/results.json

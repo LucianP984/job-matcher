@@ -25,3 +25,11 @@ def upsert_jobs(jobs: list[dict], dsn: str) -> int:
     with psycopg.connect(dsn) as conn, conn.cursor() as cur:
         cur.executemany(UPSERT_SQL, jobs)
     return len(jobs)
+
+
+def fetch_all_jobs(dsn: str) -> list[dict]:
+    sql = "SELECT id, title, company, description, url FROM jobs WHERE description IS NOT NULL"
+    with psycopg.connect(dsn) as conn, conn.cursor() as cur:
+        cur.execute(sql)
+        cols = [d.name for d in cur.description]
+        return [dict(zip(cols, row, strict=True)) for row in cur.fetchall()]
