@@ -1,0 +1,10 @@
+Jane Doe
+Machine Learning Engineer
+
+5 years of experience building production ML systems in Python.
+Strong with PyTorch, scikit-learn, transformers, and HuggingFace.
+Built recommendation models and NLP pipelines at consumer-internet scale.
+Comfortable with AWS (SageMaker, S3, Lambda), Docker, and CI/CD.
+Familiar with feature stores, MLOps, model monitoring, and A/B testing.
+MSc in Computer Science, focus on deep learning.
+Open to remote roles; based in EU timezone.

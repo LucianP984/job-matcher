@@ -1,0 +1,10 @@
+John Smith
+Senior Frontend Engineer
+
+7 years building React, TypeScript, and Next.js applications.
+Deep familiarity with Redux, React Query, GraphQL, and TailwindCSS.
+Care about accessibility (WCAG), web vitals, and design systems.
+Built Storybook component libraries used across 10+ teams.
+Experienced with Vite, Webpack, Jest, Playwright, and CI on GitHub Actions.
+Comfortable working with REST and GraphQL backends.
+Looking for remote senior or staff frontend roles.
